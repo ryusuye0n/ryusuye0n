@@ -3,6 +3,8 @@ name: 꿀꿀커밋
 on:
   schedule:
     - cron: '17 */3 * * *' # 3시간마다
+  push:
+    paths: [pigs.yml] # 설정을 바꾸면 바로 그립니다
   workflow_dispatch:
 
 permissions:
@@ -17,4 +19,4 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: ryusuye0n/kkulkkul-commit@feba0c644b35a38adf244fdcd8be9bb6a39d953c # 도감과 농장 추가
+      - uses: ryusuye0n/kkulkkul-commit@main
