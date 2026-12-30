@@ -17,4 +17,4 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: ryusuye0n/kkulkkul-commit@main
+      - uses: ryusuye0n/kkulkkul-commit@cb9108a57c6d9af38159d68712adc0ebbc4e4a2f # 능력치 카드만 있는 버전
