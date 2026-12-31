@@ -3,4 +3,9 @@
 </a>
 
 <!-- kkulkkul:start -->
+
+<a href="https://kkulkkul-commit.vercel.app/?user=ryusuye0n"><img src="kkulkkul/farm.svg" width="100%" alt="꿀꿀커밋 돼지 농장"></a>
+
+<a href="https://kkulkkul-commit.vercel.app/?user=ryusuye0n"><img src="kkulkkul/card.svg" width="300" alt="꿀꿀커밋 능력치 카드"></a>
+
 <!-- kkulkkul:end -->
